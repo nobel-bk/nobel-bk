@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Nobel Chandra Deb
 
-<!--
-**nobel-bk/nobel-bk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer in training from Thakurgaon, Bangladesh. I build practical web platforms and learn by shipping real projects.
 
-Here are some ideas to get you started:
+## Featured work
+- **Roktobindu** — a voluntary blood-donation platform I built and run for Bangladesh: [roktobindu.com.bd](https://www.roktobindu.com.bd)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+Laravel · Next.js · React · TypeScript · Tailwind CSS · Java · Python
+
+## Currently
+- Improving my full-stack skills with real projects
+- Open to freelance web projects (everything except WordPress)
+
+## Contact
+- Website: [roktobindu.com.bd](https://www.roktobindu.com.bd)
+- X: @nobelchandradeb
