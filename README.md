@@ -37,25 +37,10 @@
 
 ## 🩸 What I'm building
 
-<table>
-  <tr>
-    <td width="120" align="center"><h1>🩸</h1></td>
-    <td>
-      <h3>Roktobindu — স্বেচ্ছায় রক্তদান, মানবতার বন্ধন</h3>
-      <p>A voluntary blood-donation platform for Bangladesh: find donors, post urgent blood requests, and join a community of <b>51,000+</b> members saving lives together.</p>
-      <a href="https://www.roktobindu.com.bd"><img src="https://img.shields.io/badge/Visit-roktobindu.com.bd-ff2e4d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Roktobindu" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="120" align="center"><h1>🎬</h1></td>
-    <td>
-      <h3>ReelFit — open source</h3>
-      <p>Turn any video into a perfect <b>Reel / Short / TikTok</b> in one command: blurred background, centre crop or pad, caption safe-area preview. Powered by FFmpeg.</p>
-      <a href="https://github.com/nobel-bk/reelfit"><img src="https://img.shields.io/badge/GitHub-nobel--bk%2Freelfit-181717?style=for-the-badge&logo=github&logoColor=white" alt="ReelFit on GitHub" /></a>
-      <img src="https://img.shields.io/github/stars/nobel-bk/reelfit?style=for-the-badge&color=ff2e4d" alt="ReelFit stars" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.roktobindu.com.bd"><img src="https://img.shields.io/badge/🩸_Roktobindu-roktobindu.com.bd-ff2e4d?style=for-the-badge" alt="Roktobindu" /></a>
+  <a href="https://github.com/nobel-bk/reelfit"><img src="https://img.shields.io/badge/🎬_ReelFit-open_source-181717?style=for-the-badge&logo=github&logoColor=white" alt="ReelFit" /></a>
+</p>
 
 ---
 
