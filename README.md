@@ -40,6 +40,7 @@
 <p align="center">
   <a href="https://www.roktobindu.com.bd"><img src="https://img.shields.io/badge/🩸_Roktobindu-roktobindu.com.bd-ff2e4d?style=for-the-badge" alt="Roktobindu" /></a>
   <a href="https://github.com/nobel-bk/reelfit"><img src="https://img.shields.io/badge/🎬_ReelFit-open_source-181717?style=for-the-badge&logo=github&logoColor=white" alt="ReelFit" /></a>
+  <a href="https://github.com/nobel-bk/devpulse"><img src="https://img.shields.io/badge/🩺_DevPulse-Rust_CLI-000000?style=for-the-badge&logo=rust&logoColor=white" alt="DevPulse" /></a>
 </p>
 
 ---
