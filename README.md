@@ -46,6 +46,15 @@
       <a href="https://www.roktobindu.com.bd"><img src="https://img.shields.io/badge/Visit-roktobindu.com.bd-ff2e4d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Roktobindu" /></a>
     </td>
   </tr>
+  <tr>
+    <td width="120" align="center"><h1>🎬</h1></td>
+    <td>
+      <h3>ReelFit — open source</h3>
+      <p>Turn any video into a perfect <b>Reel / Short / TikTok</b> in one command: blurred background, centre crop or pad, caption safe-area preview. Powered by FFmpeg.</p>
+      <a href="https://github.com/nobel-bk/reelfit"><img src="https://img.shields.io/badge/GitHub-nobel--bk%2Freelfit-181717?style=for-the-badge&logo=github&logoColor=white" alt="ReelFit on GitHub" /></a>
+      <img src="https://img.shields.io/github/stars/nobel-bk/reelfit?style=for-the-badge&color=ff2e4d" alt="ReelFit stars" />
+    </td>
+  </tr>
 </table>
 
 ---
