@@ -87,7 +87,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nobel-bk&theme=tokyo-night&hide_border=true&area=true&custom_title=Nobel%27s%20Contribution%20Graph" alt="Contribution activity graph" width="100%" />
+  <img src="assets/activity.svg" alt="Contribution activity" width="100%" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
