@@ -78,7 +78,11 @@ const nobel = {
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=nobel-bk&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nobel-bk&theme=tokyo-night&hide_border=true&area=true&custom_title=Nobel%27s%20Contribution%20Graph" alt="Contribution activity graph" width="100%" />
+</p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🤝 Connect with me
 
@@ -88,6 +92,8 @@ const nobel = {
   <a href="https://fb.com/nobelbk0"><img src="https://img.shields.io/badge/Facebook-Nobel%20Bk-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="https://www.roktobindu.com.bd"><img src="https://img.shields.io/badge/Website-roktobindu.com.bd-ff2e4d?style=for-the-badge&logo=heart&logoColor=white" alt="Website" /></a>
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 <p align="center">
   <b>কোড দিয়ে ওয়েবসাইট, রক্ত দিয়ে জীবন বাঁচানোর চেষ্টা।</b><br/>
