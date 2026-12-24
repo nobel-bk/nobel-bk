@@ -16,23 +16,22 @@
 
 ## 🧑‍💻 About me
 
-```ts
-const nobel = {
-  role: "Web Developer in Training",
-  location: "Thakurgaon, Bangladesh 🇧🇩",
-  building: "Roktobindu — a voluntary blood-donation platform",
-  stack: ["Laravel", "Next.js", "React", "TypeScript", "Tailwind CSS"],
-  alsoLearning: ["Java", "Python", "Rust 🦀"],
-  bloodDonations: 37, // and counting 🩸
-  motto: "Ship real projects, learn by building 🚀",
-};
-```
+<p align="center">
+  <img src="assets/about.svg" alt="About Nobel — animated terminal card" width="100%" />
+</p>
 
-- 🔭 I'm currently building **[Roktobindu](https://www.roktobindu.com.bd)** — connecting blood donors with patients across Bangladesh
-- 🩸 President, **Roktobindu Society of Bangladesh** (since 2021) · donated blood **37 times** myself
-- 🌱 Learning full-stack web development by shipping real projects, not just watching tutorials
-- 💬 Ask me about **Laravel, Next.js, React, TypeScript**
-- ⚡ Fun fact: code by day, blood-donation calls at 2 AM — both save the day 😄
+<table>
+  <tr>
+    <td width="50%">🔭 <b>Building</b><br/><a href="https://www.roktobindu.com.bd"><b>Roktobindu</b></a> — connecting blood donors with patients across Bangladesh</td>
+    <td width="50%">🩸 <b>President</b><br/>Roktobindu Society of Bangladesh since 2021 · donated blood <b>37 times</b> myself</td>
+  </tr>
+  <tr>
+    <td width="50%">🌱 <b>Learning</b><br/>Full-stack web development by shipping real projects, not just watching tutorials</td>
+    <td width="50%">💬 <b>Ask me about</b><br/>Laravel, Next.js, React, TypeScript</td>
+  </tr>
+</table>
+
+> ⚡ Fun fact: code by day, blood-donation calls at 2 AM — both save the day 😄
 
 ---
 
