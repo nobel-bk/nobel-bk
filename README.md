@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Nobel Chandra Deb — Web Developer in Training from Bangladesh" width="100%" />
+  <img src="assets/header-v3.svg" alt="Nobel Chandra Deb — Web Developer in Training from Bangladesh" width="100%" />
 </p>
 
 <p align="center">
